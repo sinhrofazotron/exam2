@@ -1,0 +1,43 @@
+.contTabl{
+     background-color:  rgb(206, 121, 24);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.bronTabl {
+   color: black;
+}
+.descform {
+   color: black;
+   font-size: 25px;
+   font-weight: 600;
+}
+.form{  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.label{
+    width: 300px;
+    height: 30px;
+    color:black;
+    margin-top: 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+.input{
+    width: 300px;
+    height: 40px;
+     background-color:rgb(121, 95, 26);
+     border-radius: 10px;
+}
+.buttonBron{
+   margin: 10px;
+   width: 100px;
+   height: 30px;
+    cursor: pointer;
+    border-radius: 10px; 
+    border: none;
+    background-color:rgb(121, 95, 26) ;
+}

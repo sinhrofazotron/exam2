@@ -1,0 +1,8 @@
+.main{
+    width: 100%;
+    background-color: rgba(178, 190, 67, 0.438);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 30px;
+    grid-gap: 30px;
+}

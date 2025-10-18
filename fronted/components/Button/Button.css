@@ -1,0 +1,18 @@
+.Button{
+    width: 150px;
+    height: 45px;
+    cursor: pointer;
+    background-color: #f5f4f3;
+    border-radius: 10px;
+    transition: 0.5s;
+    border: none;
+}
+.Button:hover{   
+    scale: 1.2;
+    background-color: rgb(121, 95, 26);  
+}
+
+.active{
+    background-color: #7c53062a	;
+    cursor: not-allowed;
+}

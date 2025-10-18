@@ -1,0 +1,21 @@
+.footer{ 
+    width: 100%;
+    height: 150px;
+    margin: auto;
+}
+.container{
+    background-color:  rgb(109, 71, 1);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.menuFooter{
+    margin: auto;   
+}
+.ulFooter{
+    list-style: none; 
+}
+.link{
+ color: rgb(250, 250, 250);
+}
